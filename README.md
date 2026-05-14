@@ -63,7 +63,6 @@ python -m venv .venv
 # On macOS/Linux:
 source .venv/bin/activate
 
-pip install -e .
 ```
 
 ### 4. Initialize the Database
